@@ -1,12 +1,13 @@
-title: Kampjes 2027: zet je op de lijst · Bij Boer Gilles
-description: De inschrijvingen voor de boerderijkampjes van 2027 in Afsnee (Gent) openen op zondag 13 december. Zet je op de lijst en krijg als eerste de link.
+title: Kampjes 2027: de inschrijvingen zijn open · Bij Boer Gilles
+description: Schrijf je kind in voor de boerderijkampjes van 2027 in Afsnee (Gent). Kampweken in alle schoolvakanties, met een verse, warme lunch tussen de dieren.
 nav: kampen
 image: hero-groep-kippen
 ---
 <div class="wrap page-hero">
   <p class="eyebrow">Kampjes 2027</p>
-  <h1>Zet je op de lijst</h1>
-  <p class="lead">De inschrijvingen voor 2027 gaan open op zondag 13 december. Wie op de lijst staat, krijgt die dag als eerste de link.</p>
+  <h1>De inschrijvingen zijn open</h1>
+  <p class="lead">Schrijf je kind nu in voor de kampjes van 2027. Na je inschrijving krijg je persoonlijk een bevestiging, samen met de betaalgegevens.</p>
+  <div class="btns"><a class="btn" href="{{kamp_formulier}}" rel="noopener">Inschrijven voor 2027</a></div>
 </div>
 
 <section class="alt">
@@ -14,28 +15,13 @@ image: hero-groep-kippen
     <h2>Wanneer zijn er kampjes?</h2>
     <p>In alle schoolvakanties. Met Pasen zijn er twee kampweken: van maandag 29 maart tot vrijdag 2 april, en van maandag 5 tot vrijdag 9 april. In de zomer is er elke week een kamp, behalve van 26 tot 30 juli.</p>
     <p>Volle weken krijgen voorrang. Losse dagen en dagopvang bevestig ik op een vaste datum per vakantie, als er dan nog plaats is: krokus op zondag 10 januari, Pasen op zondag 28 februari, juli op zondag 2 mei, augustus op zondag 6 juni, herfst op zondag 3 oktober en kerst op zondag 21 november.</p>
+    <p>Een volle week kost {{kamp_week}}, een korte week {{kamp_korte_week}} en een losse dag {{kamp_dag}}.</p>
     <p>Een vaste leeftijd hebben we niet. Zodra je kindje zindelijk is en zelf zijn schoentjes aankrijgt, is het welkom. Meer over een kampdag lees je op de <a href="kampen.html">kampenpagina</a>.</p>
   </div>
 </section>
 
-<section id="lijst">
+<section>
   <div class="wrap narrow">
-    <h2>Op de lijst</h2>
-    <p>Dit is nog geen inschrijving, maar zo mis je de opening niet. Je krijgt meteen een bevestiging per mail.</p>
-    <form class="aanvraag" action="{{form_action}}" method="POST">
-      <input type="hidden" name="_subject" value="Website: lijst kampen 2027">
-      <input type="hidden" name="_next" value="{{site_url}}/bedankt.html">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_autoresponse" value="{{autoresponse_lijst}}">
-      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <div><label for="l-naam">Je naam</label><input id="l-naam" name="naam" autocomplete="name" required></div>
-      <div><label for="l-gsm">Gsm (voor WhatsApp)</label><input id="l-gsm" name="gsm" type="tel" autocomplete="tel"></div>
-      <div class="full"><label for="l-mail">E-mail</label><input id="l-mail" name="email" type="email" autocomplete="email" required></div>
-      <div><label for="l-vakantie">Welke vakantie(s)?</label><input id="l-vakantie" name="vakantie" placeholder="bv. Pasen week 1, augustus" required></div>
-      <div><label for="l-kids">Hoeveel kindjes en hoe oud?</label><input id="l-kids" name="kinderen" placeholder="bv. 2 kindjes, 3 en 5 jaar" required></div>
-      <div class="full"><label for="l-vraag">Nog iets dat ik moet weten?</label><textarea id="l-vraag" name="bericht"></textarea></div>
-      <p class="full small">Je gegevens gebruik ik alleen om je over de kampjes te laten weten. Zie <a href="privacy.html">privacy</a>.</p>
-      <button class="btn full" type="submit">Zet me op de lijst</button>
-    </form>
+    <p><a class="btn" href="{{kamp_formulier}}" rel="noopener">Inschrijven voor 2027</a></p>
   </div>
 </section>
